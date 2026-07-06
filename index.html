@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica de Estética</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER -->
+    <header id="header">
+        <div class="container header-content">
+            <a href="#" class="logo">Clínica de Estética</a>
+            <button class="hamburger" aria-label="Menu" id="hamburger-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#procedimentos">Resultados</a></li>
+                    <li><a href="#tratamentos">Tratamentos</a></li>
+                    <li><a href="#sobre">A Especialista</a></li>
+                    <li><a href="#faq">Dúvidas</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Realce a sua beleza natural com quem entende de estética avançada.</h1>
+                <p class="hero-subtitle">Tratamentos personalizados para pele e corpo, combinando ciência e bem-estar para devolver a sua melhor versão.</p>
+                <div class="hero-btn-wrapper">
+                    <button onclick="scrollToForm()" class="btn btn-primary">Quero Agendar Uma Consulta</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. CARROSSEL DE FOTOS -->
+    <section id="procedimentos">
+        <div class="container">
+            <h2 class="section-title">Resultados que Transformam</h2>
+            <div class="carousel-container" id="carousel">
+                <!-- Slide 1 -->
+                <div class="carousel-slide active">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Limpeza de Pele Profunda">
+                    <div class="carousel-caption">Limpeza de Pele Profunda</div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Estética Corporal">
+                    <div class="carousel-caption">Estética Corporal Avançada</div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Protocolos de Rejuvenescimento">
+                    <div class="carousel-caption">Protocolos de Rejuvenescimento</div>
+                </div>
+                
+                <button class="carousel-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="carousel-btn next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+            <div class="carousel-dots" id="carousel-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. VITRINE DE TRATAMENTOS -->
+    <section id="tratamentos">
+        <div class="container">
+            <h2 class="section-title">Protocolos Exclusivos</h2>
+            <div class="treatments-grid">
+                <!-- Tratamento 1 -->
+                <div class="treatment-card">
+                    <div class="treatment-img">
+                        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Estética Facial">
+                    </div>
+                    <div class="treatment-content">
+                        <h3 class="treatment-title">Estética Facial</h3>
+                        <p class="treatment-desc">Limpeza de Pele Profunda, Peeling, Hidratação. Protocolos para renovar o viço, clarear manchas e controlar a oleosidade de forma segura.</p>
+                        <button onclick="selectTreatment('Estética Facial')" class="btn btn-outline treatment-btn">Tenho Interesse</button>
+                    </div>
+                </div>
+                <!-- Tratamento 2 -->
+                <div class="treatment-card">
+                    <div class="treatment-img">
+                        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Estética Corporal">
+                    </div>
+                    <div class="treatment-content">
+                        <h3 class="treatment-title">Estética Corporal</h3>
+                        <p class="treatment-desc">Massagens Modeladoras e Drenagem Lifting. Reduza medidas e retenção de líquidos com técnicas avançadas e relaxantes.</p>
+                        <button onclick="selectTreatment('Estética Corporal')" class="btn btn-outline treatment-btn">Tenho Interesse</button>
+                    </div>
+                </div>
+                <!-- Tratamento 3 -->
+                <div class="treatment-card">
+                    <div class="treatment-img">
+                        <img src="https://images.unsplash.com/photo-1590439471364-192aa70c0b53?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Rejuvenescimento">
+                    </div>
+                    <div class="treatment-content">
+                        <h3 class="treatment-title">Rejuvenescimento</h3>
+                        <p class="treatment-desc">Microagulhamento e Protocolos de Colágeno. Tratamentos para amenizar linhas de expressão e promover a firmeza natural da pele.</p>
+                        <button onclick="selectTreatment('Rejuvenescimento')" class="btn btn-outline treatment-btn">Tenho Interesse</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SOBRE A PROFISSIONAL -->
+    <section id="sobre">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Clínica de Estética">
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">Conheça Nossa Clínica</h2>
+                    <h3>Clínica de Estética</h3>
+                    <p>Com anos de experiência e constante atualização científica, minha missão é elevar a sua autoestima através de tratamentos estéticos seguros e altamente eficazes.</p>
+                    <p>Acredito que a beleza é única e deve ser tratada de forma personalizada. Por isso, todos os nossos protocolos seguem rigorosos padrões de biossegurança e são desenhados para entregar não apenas resultados visíveis, mas também saúde, relaxamento e bem-estar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FAQ INTERATIVO -->
+    <section id="faq">
+        <div class="container">
+            <h2 class="section-title">Dúvidas Frequentes</h2>
+            <div class="faq-container">
+                <!-- Pergunta 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Como funciona a avaliação? <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A avaliação é o primeiro passo de qualquer tratamento. Analisamos detalhadamente a sua pele ou corpo, entendemos seus objetivos e montamos um protocolo 100% personalizado para você alcançar o melhor resultado.</p>
+                    </div>
+                </div>
+                <!-- Pergunta 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Quais as formas de pagamento? <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Aceitamos Pix, cartões de crédito em até 12x (consulte condições) e débito. Oferecemos pacotes com descontos especiais para tratamentos contínuos ou combinados.</p>
+                    </div>
+                </div>
+                <!-- Pergunta 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Preciso de algum cuidado antes do procedimento? <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Cada procedimento tem suas especificações. Para faciais, recomendamos evitar ácidos fortes dias antes. Para corporais, uma boa hidratação. Todas as orientações detalhadas são enviadas no momento do agendamento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FORMULÁRIO DE CAPTAÇÃO -->
+    <section id="contato">
+        <div class="container">
+            <h2 class="section-title">Agende sua Consulta</h2>
+            <div class="contact-container">
+                <form id="whatsappForm" onsubmit="sendToWhatsapp(event)" novalidate>
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" class="form-control" placeholder="Digite seu nome completo">
+                        <div class="error-message" id="nomeError">Por favor, insira seu nome completo.</div>
+                    </div>
+                    <div class="form-group">
+                        <label for="procedimento">Qual procedimento deseja orçar?</label>
+                        <select id="procedimento" class="form-control">
+                            <option value="">Selecione um tratamento...</option>
+                            <option value="Estética Facial">Estética Facial (Limpeza, Peeling, etc)</option>
+                            <option value="Estética Corporal">Estética Corporal (Massagens, Drenagem)</option>
+                            <option value="Rejuvenescimento">Rejuvenescimento (Microagulhamento)</option>
+                            <option value="Outro / Quero uma avaliação">Outro / Quero uma avaliação personalizada</option>
+                        </select>
+                        <div class="error-message" id="procError">Por favor, selecione um procedimento.</div>
+                    </div>
+                    <button type="submit" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Confirmar e Chamar no WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER PREMIUM -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">Clínica de Estética</div>
+                    <p style="margin-bottom: 20px; color: rgba(255,255,255,0.7);">Estética Avançada com excelência, biossegurança e resultados reais para sua autoestima.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Edifício Premium Medical, Sala 402 - Centro</p>
+                    <p><i class="fab fa-whatsapp"></i> (11) 99999-9999</p>
+                    <p><i class="far fa-envelope"></i> contato@anapaulaestetica.com.br</p>
+                </div>
+                <div class="footer-info">
+                    <h4>Horário de Funcionamento</h4>
+                    <p><i class="far fa-clock"></i> Seg a Sex: 09:00 - 19:00</p>
+                    <p><i class="far fa-clock"></i> Sábados: 09:00 - 13:00</p>
+                    <p><i class="far fa-clock"></i> Domingos: Fechado</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Clínica de Estética. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+    <a href="https://wa.me/5511999999999" target="_blank" class="whatsapp-float" aria-label="Fale conosco no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
+</body>
+</html>
